@@ -1,6 +1,6 @@
 # Sequence Tool®
 
-<img src="https://sequencetool.com/img/sequence-app-icon.png" width="72" alt="Sequence Tool app icon">
+<img src="assets/icon-1.4.png" width="72" alt="Sequence Tool app icon">
 
 **Sequence Tool** is a native (Swift + Rust) macOS app for editing video like text. Find the story in long recordings, clean and sync every angle, and export on Mac.
 
