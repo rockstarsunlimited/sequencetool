@@ -64,6 +64,7 @@ Requires **Apple silicon and macOS Sequoia 15.4 or later** (`macOS 15.4+`).
 - **Mac App Store**: Free to download; an Annual subscription or one-time Lifetime purchase unlocks all features
 - **Setapp**: Included with your Setapp membership
 - **Sequence CLI (`sq`)**: Optional companion tool via Homebrew (`brew install rockstarsunlimited/sequence/sequence`) or `curl -fsSL https://sequencetool.com/install.sh | sh`
+- **Agent Skill**: Install the Sequence skill for coding agents via `npx skills add rockstarsunlimited/sequencetool@sequence`
 
 For product details, documentation, and current releases, visit [sequencetool.com](https://sequencetool.com).
 
